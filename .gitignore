@@ -1,0 +1,35 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Logs and temp files
+*.log
+tmp/
+temp/
+.tmp/
+
+# Local generated outputs
+*.sqlite
+*.db
+
+# Local source documents kept out of the public repo by default
+QCM8550 DATASHEET/
+*.exe
